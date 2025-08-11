@@ -1,0 +1,86 @@
+body {
+  background-image: url("https://www.shutterstock.com/shutterstock/videos/20237377/thumb/1.jpg?ip=x480");
+  background-size: cover;
+}
+
+/* General form section styling */
+.formSection {
+  max-width: 400px;
+  /* limits form width */
+  margin: 50px auto;
+  /* centers form vertically & horizontally */
+  padding: 25px;
+  background: #ffffff;
+  /* white background */
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  /* soft shadow */
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading styling */
+.formSection h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input container */
+.inputDiv {
+  margin-top: 10px;
+}
+
+/* Input field styling */
+.inputDiv input[type="text"] {
+  width: 90%;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus effect on input */
+.inputDiv input[type="text"]:focus {
+  border-color: #007BFF;
+  /* blue border on focus */
+  outline: none;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+/* Submit button styling */
+.submitBtn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #007BFF, #0056b3);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.submitBtn:hover {
+  background: linear-gradient(90deg, #0056b3, #003d82);
+  transform: scale(1.05);
+}
+
+/* Small screen responsiveness */
+@media (max-width: 500px) {
+  .formSection {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .formSection h2 {
+    font-size: 1.2rem;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+}
